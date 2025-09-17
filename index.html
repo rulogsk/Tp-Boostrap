@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LA IA</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="estilo.css">
+  </head>
+  <body id="Inicio">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand">LA IA</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#Inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#Que es la IA">Que es</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#Linea historica">Historia</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header>
+      <h1>La Inteligencia Artificial</h1>
+    </header>
+    <!-- Carrusel -->
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="IMAGENES/ia1.jpeg"
+            class="d-block w-100 imagen-carrusel"
+            alt="Slide 1"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="IMAGENES/ia2.jpeg"
+            class="d-block w-100 imagen-carrusel"
+            alt="Slide 2"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="IMAGENES/ia3.jpeg"
+            class="d-block w-100 imagen-carrusel"
+            alt="Slide 3"
+          />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <!-- Sección hablando sobre la ia y sus restricciones en arg -->
+    <section class="container my-5" id="Que es la IA">
+      <h2>Que es la IA</h2>
+      <p>
+        La Inteligencia Artificial (IA) es una rama de la informática que busca
+        crear sistemas capaces de realizar tareas que normalmente requieren de
+        la inteligencia humana. Esto incluye aprender de la experiencia,
+        reconocer patrones, procesar lenguaje, analizar grandes cantidades de
+        datos y tomar decisiones automáticas. <br />
+        Un ejemplo sencillo son los asistentes virtuales como Siri o Alexa, que
+        entienden la voz y responden a preguntas. También la vemos en los
+        sistemas de recomendación de YouTube, Netflix o Spotify, en aplicaciones
+        de diagnóstico médico y hasta en herramientas de detección de fraudes
+        bancarios. En todos los casos, la IA no “piensa” como un humano, sino
+        que procesa información y ofrece resultados basados en algoritmos y
+        modelos matemáticos.
+      </p>
+      <h2>Restricciones de uso</h2>
+      <p id="bordes">
+        En Argentina, aunque la IA se está implementando cada vez más en En
+        Argentina, todavía no existe una ley específica que regule la
+        Inteligencia Artificial de manera integral. Sin embargo, su uso no está
+        fuera de control, porque se aplica la normativa ya vigente en materia de
+        protección de datos y derechos de las personas. La ley más importante es
+        la Ley 25.326 de Protección de Datos Personales, que establece cómo
+        deben tratarse los datos de los ciudadanos y garantiza derechos como el
+        acceso, la rectificación y la supresión de información personal. Esto es
+        clave porque muchos sistemas de IA funcionan justamente analizando datos
+        de usuarios. <br />
+        <mark>Fuente:</mark>
+        <a href="https://www.oas.org/juridico/pdfs/arg_ley25326.pdf"
+          >Ley 25.326 – Protección de Datos Personales (PDF)</a
+        > <br>
+        Además, en el Congreso Nacional se han presentado proyectos de ley para
+        regular la IA. Estos proyectos proponen, entre otras cosas:
+        <ul>
+          <li>Establecer principios de transparencia y responsabilidad en el uso de algoritmos.</li>
+        <li>Garantizar la seguridad y privacidad de los datos. Crear marcos éticos
+        para que la IA no vulnere derechos fundamentales.</li>
+        Algunos de los
+        proyectos más relevantes son: 
+        <li>Proyecto de Ley de Responsabilidad Algorítmica e Inteligencia Artificial (2024): <a href="https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2024/PDF2024/TP2024/0805-D-2024.pdf">Ver texto oficial en Diputados (PDF)</a></li>
+        <li>Proyecto de Ley de Protección de Datos Personales en Sistemas de IA (2025): <a href="https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2025/PDF2025/4243-D-2025.pdf">Ver texto oficial en Diputados (PDF) </a> </li>
+        Incluso, organismos públicos argentinos elaboraron guías de buenas prácticas para orientar el uso ético de la IA,
+         como la publicada por la Agencia de Acceso a la Información Pública en 2023. <a href="https://www.argentina.gob.ar/sites/default/files/guia_ai-final-2025.pdf">Guía para una Inteligencia Artificial Responsable (PDF oficial)</a>
+        </ul>
+      </p>
+    </section>
+
+    <!-- Sección hablando de linea historica -->
+    <section class="container my-5" id="Linea historica">
+      <div class="container my-5">
+        <h2>Linea historica</h2>
+
+        <div class="accordion" id="miAcordeon">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+              >
+                SIGLO XX
+              </button>
+            </h2>
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse"
+              data-bs-parent="#miAcordeon"
+            >
+              <div class="accordion-body">
+                <ul>
+                  <li>
+                    Era de la Segunda Guerra Mundial: El Nacimiento de la IA
+                    Aplicada a la Criptografía
+                  </li>
+                  <li>
+                    Mayo de 1938: El almirante Sir Hugh Sinclair, del Servicio
+                    de Inteligencia Británico (MI6), concibe la idea de
+                    establecer un centro de operaciones, que luego sería
+                    Bletchley Park.
+                  </li>
+                  <li>
+                    1939: El Servicio de Inteligencia Británico recluta a un
+                    equipo de treinta y cinco físicos y matemáticos, incluyendo
+                    a Alan Turing y Dillwyn Knox, para Bletchley Park, con la
+                    misión de descifrar el código "Enigma" usado por los
+                    alemanes.
+                  </li>
+                  <li>
+                    Durante este período, se desarrolló en Bletchley Park la
+                    máquina electromecánica conocida como «Bombe», basada en un
+                    proyecto creado por el matemático polaco Marian Rejewski en
+                    1939, para descifrar los mensajes encriptados por la máquina
+                    Enigma.
+                  </li>
+                  <li>
+                    La criptografía y la IA fueron impulsadas en Bletchley Park
+                    durante la Segunda Guerra Mundial.
+                  </li>
+                  <li>Postguerra y Hitos Teóricos de la IA</li>
+                  <li>
+                    1948: Nace el primer programa de ajedrez, desarrollado por
+                    Alan Turing y David Champernowne en Mánchester.
+                  </li>
+                  <li>
+                    1949: Donald Hebb enuncia el principio "neurons that fire
+                    together wire together" (neuronas que se activan juntas, se
+                    conectan).
+                  </li>
+                  <li>
+                    1950: Alan Turing publica un artículo académico donde
+                    presenta el andamiaje teórico de la prueba de Turing, para
+                    determinar si una máquina puede pensar como un ser humano.
+                  </li>
+                  <li>
+                    2 de junio de 1954: Fallece Alan Turing, cuya historia es
+                    considerada una "profunda tragedia humana".
+                  </li>
+                  <li>
+                    Primeros Bots Conversacionales y Resurgimiento de Redes
+                    Neuronales
+                  </li>
+                  <li>
+                    1966: Joseph Weizenbaum, profesor del MIT, programa Eliza,
+                    el primer bot conversacional de la historia.
+                  </li>
+                  <li>
+                    1971: ARPANET, una red del Departamento de Defensa de los
+                    Estados Unidos, conecta veintitrés ordenadores.
+                  </li>
+                  <li>
+                    Décadas atrás (desde la perspectiva de los autores), John
+                    Hopfield concibe las redes neuronales para resolver
+                    problemas cotidianos.
+                  </li>
+                  <li>
+                    Unos veinte años después de 1971 (aproximadamente en los
+                    años 90): Se configura el protocolo de la red informática
+                    mundial (WWW) y comienza la alimentación de las redes
+                    neuronales con datos.
+                  </li>
+                  <li>
+                    1989 y 1998: Se publican dos trabajos fundamentales que
+                    establecen las bases de las redes profundas.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+              >
+                Siglo XXI
+              </button>
+            </h2>
+            <div
+              id="collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#miAcordeon"
+            >
+              <div class="accordion-body">
+                <ul>
+                  <li>
+                    Siglo XXI: Deep Learning, Aceleración por GPU y Grandes
+                    Modelos de Lenguaje
+                  </li>
+                  <li>
+                    Últimos veinte años (aproximadamente 2000s-2020s): Se
+                    populariza el uso de GPU (Graphics Processing Unit) para el
+                    procesamiento gráfico, lo que agiliza el trabajo del
+                    procesador central y permite el entrenamiento de redes
+                    neuronales.
+                  </li>
+                  <li>
+                    2015: La compañía DeepMind (adquirida por Google) presenta
+                    una IA entrenada con millones de partidas de Go.
+                  </li>
+                  <li>
+                    2016 (implícito): AlphaGo derrota al campeón mundial de Go,
+                    Lee Se-dol, en una partida con movimientos sorprendentes.
+                  </li>
+                  <li>
+                    Posteriormente (sucesor de AlphaGo): AlphaZero aprende a
+                    jugar Go y ajedrez desde cero, sin conocimiento estratégico
+                    humano previo.
+                  </li>
+                  <li>
+                    2017: Se publica el artículo "Attention is all you need" por
+                    la Universidad de Toronto, que introduce la innovadora
+                    arquitectura «transformer», fundamental para los grandes
+                    modelos de lenguaje actuales.
+                  </li>
+                  <li>
+                    Mediados de 2018: Se lanza el primer modelo de GPT, que
+                    contaba con 120 millones de parámetros.
+                  </li>
+                  <li>
+                    2019: OpenAI se convierte en una empresa, moviendo capital
+                    de sus fundadores (como Elon Musk, Peter Thiel, Reid Hoffman
+                    y Sam Altman) a una empresa privada.
+                  </li>
+                  <li>
+                    Febrero de 2019: Se lanza GPT-2, entrenado sobre 80 millones
+                    de páginas web y con 1.500 millones de parámetros.
+                  </li>
+                  <li>
+                    Posteriormente: Llega GPT-3, elevando la capacidad a 175.000
+                    millones de parámetros y procesando 45 TB de datos.
+                  </li>
+                  <li>
+                    2020: La Universidad china de Zhejiang diseña una IA capaz
+                    de detectar patrones ocultos en las caras con gran
+                    precisión.
+                  </li>
+                  <li>
+                    Marzo de 2023: Se presenta GPT-4, la versión más reciente,
+                    aunque el número de parámetros no fue revelado.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección con tarjetas que llevan a los demas html -->
+    <section class="container my-5">
+      <h3>Otras IAs</h3>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <img
+              src="IMAGENES/google1.jpeg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Google assistant</h5>
+              <p class="card-text">Una asistente de IA.</p>
+              <a href="google.html" class="btn btn-primary">Ir</a>
+            </div>
+          </div>
+        </div>
+      </div>
+            <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <img
+              src="IMAGENES/midjourney1.jpeg"
+              class="card-img-top"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">MidJourney</h5>
+              <p class="card-text">Creación de imagen.</p>
+              <a href="midjourney.html" class="btn btn-primary">Ir</a>
+            </div>
+          </div>
+        </div>
+      </div>
+                  <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <img
+              src="IMAGENES/runwaygen-21.jpeg"
+              class="card-img-top"
+              alt="..."/>
+            <div class="card-body">
+              <h5 class="card-title">Runway GEN-2</h5>
+              <p class="card-text">Creación de video.</p>
+              <a href="runwaygen-2.html" class="btn btn-primary">Ir</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+      <p>
+        © Gonzalez Julián <br />
+        Lingua Jacquelin <br />
+        Independencia 3082 <br />
+        Escuela Gral. Jose de San Martin N°669
+      </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+.imagen-carrusel {
+    max-height: 400px;
+    height: 100%;
+    margin margin-right: 25px;: 25px;
+    padding: 25px;
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+header{
+    text-align: center;
+    background-image: url(IMAGENES/headerbackground.jpeg);
+    color: white;
+}
+#bordes {
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 15px;
+}
